@@ -1,0 +1,37 @@
+{
+  "date": "20260514",
+  "date_formatted": "2026-05-14",
+  "total": 2,
+  "tasks": [
+    {
+      "id": "article-01",
+      "type": "article",
+      "title": "从 Copilot 到 Agent：手把手搭建你的 AI 自动化执行系统",
+      "keywords": [
+        "AI Agent",
+        "自动化工作流",
+        "多智能体协作",
+        "代码Agent",
+        "自主任务执行"
+      ],
+      "angle": "从 Copilot 补全代码到能独立完成多步骤任务的 Autonomous Agent，介绍当前主流 agent 框架（如 OpenAI Agents SDK、Claude Agent、开源 LangGraph），配合真实场景案例（自动整理数据、跨系统信息采集、定时任务编排），给出从零搭建个人 AI 执行系统的实操路径",
+      "target_length": 1500,
+      "status": "pending"
+    },
+    {
+      "id": "article-02",
+      "type": "article",
+      "title": "AI 搜索 vs 传统搜索：信息获取效率的范式转移",
+      "keywords": [
+        "AI搜索",
+        "Perplexity",
+        "DeepSeek搜索",
+        "信息检索",
+        "知识获取"
+      ],
+      "angle": "对比以 Perplexity、Google AI Overviews、DeepSeek 联网搜索为代表的 AI 搜索与传统搜索引擎的核心差异，聚焦三种高频场景（实时资讯追踪、深度研究调研、代码/技术问题排查），展示如何用 AI 搜索将信息获取效率提升 3-5 倍并给出搜索策略组合建议",
+      "target_length": 1500,
+      "status": "pending"
+    }
+  ]
+}

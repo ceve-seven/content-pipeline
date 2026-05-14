@@ -1,0 +1,99 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - img "DeepSeek Logo" [ref=e5]
+      - link "🎉 DeepSeek-V4 Preview is here with stronger Agent capabilities and top-tier reasoning. Now available on web, app, and API. Click for details." [ref=e7] [cursor=pointer]:
+        - /url: https://x.com/deepseek_ai/status/2047516922263285776
+      - img [ref=e8]
+      - generic [ref=e27]: Into the unknown
+      - generic [ref=e28]:
+        - link "Start Now Free access to DeepSeek. Experience the intelligent model." [ref=e29] [cursor=pointer]:
+          - /url: https://chat.deepseek.com
+          - generic [ref=e30]: Start Now
+          - generic [ref=e31]:
+            - text: Free access to DeepSeek.
+            - text: Experience the intelligent model.
+        - link "Access API Build with the latest DeepSeek models. Powerful models, smooth experience." [ref=e32] [cursor=pointer]:
+          - /url: https://platform.deepseek.com
+          - generic [ref=e33]: Access API
+          - generic [ref=e34]:
+            - text: Build with the latest DeepSeek models.
+            - text: Powerful models, smooth experience.
+    - generic [ref=e35]:
+      - link "API Docs" [ref=e36] [cursor=pointer]:
+        - /url: https://api-docs.deepseek.com
+      - link "Get App" [ref=e37] [cursor=pointer]:
+        - /url: ""
+      - link "中文" [ref=e38] [cursor=pointer]:
+        - /url: /
+  - generic [ref=e41]:
+    - generic [ref=e42]:
+      - img "DeepSeek Logo" [ref=e43]
+      - generic [ref=e44]:
+        - link "deepseek_ai:email" [ref=e45] [cursor=pointer]:
+          - /url: mailto:service@deepseek.com
+          - img [ref=e47]
+        - link "deepseek_ai:github" [ref=e50] [cursor=pointer]:
+          - /url: https://github.com/deepseek-ai
+          - img [ref=e52]
+        - link "deepseek_ai:twitter" [ref=e55] [cursor=pointer]:
+          - /url: https://twitter.com/deepseek_ai
+          - img [ref=e57]
+        - link "deepseek_ai:zhihu" [ref=e60] [cursor=pointer]:
+          - /url: https://www.zhihu.com/org/deepseek-75
+          - img [ref=e62]
+        - link "deepseek_ai:rednote" [ref=e67] [cursor=pointer]:
+          - /url: https://www.xiaohongshu.com/user/profile/66821202000000001b01a005
+          - img [ref=e69]
+      - generic [ref=e75]:
+        - generic [ref=e76]: © 2026 DeepSeek. All rights reserved.
+        - link "浙ICP备2023025841号" [ref=e77] [cursor=pointer]:
+          - /url: https://beian.miit.gov.cn/
+        - link "浙B2-20250178" [ref=e78] [cursor=pointer]:
+          - /url: https://tsm.miit.gov.cn/dxxzsp/xkz/xkzgl/resource/qiyesearch.jsp?num=%E6%B5%99B2-20250178&type=xuke
+        - link "浙公网安备33010502011812号" [ref=e79] [cursor=pointer]:
+          - /url: https://beian.mps.gov.cn/#/query/webSearch?code=33010502011812
+    - generic [ref=e80]:
+      - generic [ref=e81]: Research
+      - link "DeepSeek R1" [ref=e82] [cursor=pointer]:
+        - /url: https://github.com/deepseek-ai/DeepSeek-R1
+      - link "DeepSeek V3" [ref=e83] [cursor=pointer]:
+        - /url: https://github.com/deepseek-ai/DeepSeek-V3
+      - link "DeepSeek Coder V2" [ref=e84] [cursor=pointer]:
+        - /url: https://github.com/deepseek-ai/DeepSeek-Coder-V2
+      - link "DeepSeek VL" [ref=e85] [cursor=pointer]:
+        - /url: https://github.com/deepseek-ai/DeepSeek-VL
+      - link "DeepSeek V2" [ref=e86] [cursor=pointer]:
+        - /url: https://github.com/deepseek-ai/DeepSeek-V2
+      - link "DeepSeek Coder" [ref=e87] [cursor=pointer]:
+        - /url: https://github.com/deepseek-ai/DeepSeek-Coder
+      - link "DeepSeek Math" [ref=e88] [cursor=pointer]:
+        - /url: https://github.com/deepseek-ai/DeepSeek-Math
+      - link "DeepSeek LLM" [ref=e89] [cursor=pointer]:
+        - /url: https://github.com/deepseek-ai/DeepSeek-LLM
+    - generic [ref=e90]:
+      - generic [ref=e91]: Product
+      - link "DeepSeek App" [ref=e92] [cursor=pointer]:
+        - /url: https://download.deepseek.com/app/
+      - link "DeepSeek Chat" [ref=e93] [cursor=pointer]:
+        - /url: https://chat.deepseek.com
+      - link "DeepSeek Platform" [ref=e94] [cursor=pointer]:
+        - /url: https://platform.deepseek.com
+      - link "API Pricing" [ref=e95] [cursor=pointer]:
+        - /url: https://api-docs.deepseek.com/quick_start/pricing
+      - link "Service Status" [ref=e96] [cursor=pointer]:
+        - /url: https://status.deepseek.com
+    - generic [ref=e97]:
+      - generic [ref=e98]: Legal & Safety
+      - link "Privacy Policy" [ref=e99] [cursor=pointer]:
+        - /url: https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html
+      - link "Terms of Use" [ref=e100] [cursor=pointer]:
+        - /url: https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html
+      - link "Report Vulnerabilities" [ref=e101] [cursor=pointer]:
+        - /url: mailto:security@deepseek.com
+      - link "Transparency" [ref=e102] [cursor=pointer]:
+        - /url: /en/transparency/
+    - generic [ref=e103]:
+      - generic [ref=e104]: Join Us
+      - link "Job Description" [ref=e105] [cursor=pointer]:
+        - /url: https://app.mokahr.com/social-recruitment/high-flyer/140576
